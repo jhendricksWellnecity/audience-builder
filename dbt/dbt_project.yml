@@ -1,0 +1,90 @@
+name: 'audience_builder'
+version: '1.0.0'
+config-version: 2
+
+profile: 'wellnecity'
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  audience_builder:
+    +schema: audience_builder
+    01_origin:
+      +materialized: view
+    02_event:
+      +materialized: table
+    03_feature:
+      +materialized: table
+    04_evidence:
+      +materialized: table
+    05_summary:
+      +materialized: table
+
+vars:
+  cohort_config:
+    cohorts:
+      CANCER:
+        description: "Member has at least one cancer diagnosis in the lookback window"
+        min_event_count: 1
+        opportunity_reduction_rate: 0.15
+        opportunity_rate_source: "TBD — pending clinical review"
+        sources:
+          - ref_model: cohort_origin_medical
+            member_id_field: Wellnecity_Member_ID
+            service_date_field: claim_date_of_service_start
+            claim_id_field: claim_id
+            claim_line_field: claim_line_number
+            spend_field: total_payor_paid
+            conditions:
+              - field: diagnosis_code_category
+                operator: in
+                values: ["CANCER"]
+
+      FREQUENT_ER:
+        description: "Member has 3 or more distinct ER visit days in the lookback window"
+        min_event_count: 3
+        opportunity_reduction_rate: 0.25
+        opportunity_rate_source: "TBD — pending clinical review"
+        sources:
+          - ref_model: cohort_origin_medical
+            member_id_field: Wellnecity_Member_ID
+            service_date_field: claim_date_of_service_start
+            claim_id_field: claim_id
+            claim_line_field: claim_line_number
+            spend_field: total_payor_paid
+            conditions:
+              - field: site_of_service
+                operator: in
+                values: ["ER Visit"]
+
+    feature:
+      lookback_days: 365
+      spine_start: '2025-01-01'
+      client_ids:
+        - applerehab
+        - agape
+      eligibility_model: cohort_origin_eligibility
+      eligibility_start_field: coverage_start_date
+      eligibility_end_field: coverage_end_date
+      eligibility_dob_field: date_of_birth
+      cases_model: cohort_origin_cases
+      clients:
+        applerehab:
+          description: "Apple Rehab"
+          cohorts:
+            CANCER: {}
+            FREQUENT_ER: {}
+        agape:
+          description: "Agape"
+          cohorts:
+            CANCER: {}
+            FREQUENT_ER: {}

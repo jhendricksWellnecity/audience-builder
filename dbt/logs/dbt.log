@@ -1,0 +1,448 @@
+[0m05:05:19.715537 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011B26AD7490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011B27B74400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011B27B74250>]}
+
+
+============================== 05:05:19.721920 | 3be5238a-cd59-4a35-ba99-40ef2492b328 ==============================
+[0m05:05:19.721920 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:05:19.723207 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs', 'profiles_dir': '.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m05:05:19.728203 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m05:05:19.728203 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Credentials in profile "wellnecity", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+[0m05:05:19.730212 [debug] [MainThread]: Command `dbt compile` failed at 05:05:19.730212 after 0.12 seconds
+[0m05:05:19.731206 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011B26AD7490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011B27B75150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011B27B75C60>]}
+[0m05:05:19.732284 [debug] [MainThread]: Flushing usage events
+[0m05:05:20.373653 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:06:15.699176 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6ED174F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6FDBBBE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6FDBBD90>]}
+
+
+============================== 05:06:15.703696 | 8bb53aa1-8cd9-436a-9e44-2172280c640d ==============================
+[0m05:06:15.703696 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:06:15.704696 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs', 'profiles_dir': '.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m05:06:15.709697 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m05:06:15.709697 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Credentials in profile "wellnecity", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+[0m05:06:15.711695 [debug] [MainThread]: Command `dbt compile` failed at 05:06:15.711695 after 0.11 seconds
+[0m05:06:15.711695 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6ED174F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6FDBAF20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6FDBA440>]}
+[0m05:06:15.712698 [debug] [MainThread]: Flushing usage events
+[0m05:06:15.890049 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:08:12.175609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7895F74C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F78A69BC40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F78A69BE20>]}
+
+
+============================== 05:08:12.178610 | 243b4c81-4bd3-4d07-9fed-22bb483917b9 ==============================
+[0m05:08:12.178610 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:08:12.179610 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': '.dbt', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m05:08:12.184610 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m05:08:12.184610 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Credentials in profile "wellnecity", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+[0m05:08:12.187610 [debug] [MainThread]: Command `dbt compile` failed at 05:08:12.187610 after 0.11 seconds
+[0m05:08:12.187610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7895F74C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F78A69AFB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F78A69A4D0>]}
+[0m05:08:12.188610 [debug] [MainThread]: Flushing usage events
+[0m05:08:12.592760 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:14:28.945611 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DC598E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DE5C83D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DE5C81F0>]}
+
+
+============================== 05:14:28.949942 | bbb424d9-9554-46d0-81ef-5494aac0c656 ==============================
+[0m05:14:28.949942 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:14:28.950943 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs'}
+[0m05:14:30.381488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bbb424d9-9554-46d0-81ef-5494aac0c656', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DB006D70>]}
+[0m05:14:30.439966 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bbb424d9-9554-46d0-81ef-5494aac0c656', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1FF3AC220>]}
+[0m05:14:30.440966 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m05:14:30.969697 [error] [MainThread]: Encountered an error:
+Compilation Error
+  dbt found 1 package(s) specified in packages.yml, but only 0 package(s) installed in dbt_packages. Run "dbt deps" to install package dependencies.
+[0m05:14:30.972694 [debug] [MainThread]: Command `dbt compile` failed at 05:14:30.971694 after 2.13 seconds
+[0m05:14:30.972694 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DC598E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DE575270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C1DE574250>]}
+[0m05:14:30.974018 [debug] [MainThread]: Flushing usage events
+[0m05:14:31.345913 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:14:44.309481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F6608DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F84DD600>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F84DFFA0>]}
+
+
+============================== 05:14:44.312483 | 0be9dfb2-15bc-41d9-8168-0cc621b3a92e ==============================
+[0m05:14:44.312483 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:14:44.314485 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\John Hendricks\\Desktop\\wellnecity-raas\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt deps', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs'}
+[0m05:14:44.453630 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0be9dfb2-15bc-41d9-8168-0cc621b3a92e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F84DD600>]}
+[0m05:14:44.474644 [debug] [MainThread]: Set downloads directory='C:\Users\JOHNHE~1\AppData\Local\Temp\dbt-downloads-bkrauguq'
+[0m05:14:44.475650 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m05:14:45.231583 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m05:14:45.233578 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m05:14:45.346204 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m05:14:45.362720 [info ] [MainThread]: Updating lock file in file path: C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt/package-lock.yml
+[0m05:14:45.366720 [debug] [MainThread]: Set downloads directory='C:\Users\JOHNHE~1\AppData\Local\Temp\dbt-downloads-t31xa1tp'
+[0m05:14:45.370719 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m05:14:45.884672 [info ] [MainThread]: Installed from version 1.3.3
+[0m05:14:45.886671 [info ] [MainThread]: Up to date!
+[0m05:14:45.886671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '0be9dfb2-15bc-41d9-8168-0cc621b3a92e', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F86F0670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F66DDDB0>]}
+[0m05:14:45.890748 [debug] [MainThread]: Command `dbt deps` succeeded at 05:14:45.890748 after 1.68 seconds
+[0m05:14:45.890748 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F6608DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F84DD600>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6F66DDDB0>]}
+[0m05:14:45.891747 [debug] [MainThread]: Flushing usage events
+[0m05:14:46.059423 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:14:50.553940 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB73208DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB751C83D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB751C81F0>]}
+
+
+============================== 05:14:50.557447 | 027a2b26-4acf-4db2-aae0-6b582e266694 ==============================
+[0m05:14:50.557447 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:14:50.558448 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.dbt', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs'}
+[0m05:14:51.710187 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB732D8C40>]}
+[0m05:14:51.769815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB14FAC1C0>]}
+[0m05:14:51.771108 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m05:14:52.317840 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m05:14:52.319840 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m05:14:52.320850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB16543760>]}
+[0m05:14:53.800879 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB16DEC4C0>]}
+[0m05:14:53.890475 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:14:53.894481 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:14:53.907855 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB16E38070>]}
+[0m05:14:53.907855 [info ] [MainThread]: Found 7 models, 4 sources, 667 macros
+[0m05:14:53.908854 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB16AB9270>]}
+[0m05:14:53.910828 [info ] [MainThread]: 
+[0m05:14:53.911829 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m05:14:53.911829 [info ] [MainThread]: 
+[0m05:14:53.912828 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m05:14:53.917827 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_wncty-ptfm-data-prd-db78_development_reporting_audience_builder'
+[0m05:14:53.918827 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m05:14:56.202087 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '027a2b26-4acf-4db2-aae0-6b582e266694', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB16ACECB0>]}
+[0m05:14:56.203506 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m05:14:56.212565 [debug] [Thread-1 (]: Began running node model.audience_builder.cohort_origin_cases
+[0m05:14:56.212565 [debug] [Thread-2 (]: Began running node model.audience_builder.cohort_origin_eligibility
+[0m05:14:56.213737 [debug] [Thread-3 (]: Began running node model.audience_builder.cohort_origin_medical
+[0m05:14:56.213737 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_cases'
+[0m05:14:56.214746 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_eligibility'
+[0m05:14:56.215750 [debug] [Thread-3 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_medical'
+[0m05:14:56.215750 [debug] [Thread-1 (]: Began compiling node model.audience_builder.cohort_origin_cases
+[0m05:14:56.216749 [debug] [Thread-2 (]: Began compiling node model.audience_builder.cohort_origin_eligibility
+[0m05:14:56.217753 [debug] [Thread-3 (]: Began compiling node model.audience_builder.cohort_origin_medical
+[0m05:14:56.226749 [debug] [Thread-1 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_cases"
+[0m05:14:56.231748 [debug] [Thread-2 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_eligibility"
+[0m05:14:56.235747 [debug] [Thread-3 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_medical"
+[0m05:14:56.241748 [debug] [Thread-2 (]: Began executing node model.audience_builder.cohort_origin_eligibility
+[0m05:14:56.241748 [debug] [Thread-1 (]: Began executing node model.audience_builder.cohort_origin_cases
+[0m05:14:56.242748 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m05:14:56.242748 [debug] [Thread-3 (]: Began executing node model.audience_builder.cohort_origin_medical
+[0m05:14:56.244104 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m05:14:56.245119 [debug] [Thread-2 (]: Finished running node model.audience_builder.cohort_origin_eligibility
+[0m05:14:56.245119 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m05:14:56.249124 [debug] [Thread-1 (]: Finished running node model.audience_builder.cohort_origin_cases
+[0m05:14:56.251126 [debug] [Thread-3 (]: Finished running node model.audience_builder.cohort_origin_medical
+[0m05:14:56.252124 [debug] [Thread-4 (]: Began running node model.audience_builder.cohort_events
+[0m05:14:56.253126 [debug] [Thread-4 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_events'
+[0m05:14:56.254125 [debug] [Thread-4 (]: Began compiling node model.audience_builder.cohort_events
+[0m05:14:56.257124 [debug] [Thread-4 (]: Writing injected SQL for node "model.audience_builder.cohort_events"
+[0m05:14:56.260126 [debug] [Thread-4 (]: Began executing node model.audience_builder.cohort_events
+[0m05:14:56.260634 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m05:14:56.261637 [debug] [Thread-4 (]: Finished running node model.audience_builder.cohort_events
+[0m05:14:56.262642 [debug] [Thread-1 (]: Began running node model.audience_builder.cohort_features
+[0m05:14:56.263407 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_origin_cases, now model.audience_builder.cohort_features)
+[0m05:14:56.263958 [debug] [Thread-1 (]: Began compiling node model.audience_builder.cohort_features
+[0m05:14:56.273050 [debug] [Thread-1 (]: On model.audience_builder.cohort_features: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "wellnecity", "target_name": "dev", "node_id": "model.audience_builder.cohort_features"} */
+
+
+        select 
+
+    datetime_diff(
+        cast(date_trunc(current_date(), month) as datetime),
+        cast(cast('2025-01-01' as date) as datetime),
+        month
+    )
+
+  
+[0m05:14:56.274104 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m05:14:56.873851 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=wncty-ptfm-data-prd-db78&j=bq:US:29341cfb-4834-4db9-bcc3-99b007071cf9&page=queryresults
+[0m05:14:57.098511 [debug] [Thread-1 (]: SQL status: OK in 0.224 seconds
+[0m05:14:57.509643 [debug] [Thread-1 (]: Writing injected SQL for node "model.audience_builder.cohort_features"
+[0m05:14:57.512646 [debug] [Thread-1 (]: Began executing node model.audience_builder.cohort_features
+[0m05:14:57.515643 [debug] [Thread-1 (]: Finished running node model.audience_builder.cohort_features
+[0m05:14:57.516645 [debug] [Thread-2 (]: Began running node model.audience_builder.cohort_evidence
+[0m05:14:57.517645 [debug] [Thread-4 (]: Began running node model.audience_builder.cohort_summary
+[0m05:14:57.517645 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_origin_eligibility, now model.audience_builder.cohort_evidence)
+[0m05:14:57.518643 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_events, now model.audience_builder.cohort_summary)
+[0m05:14:57.519647 [debug] [Thread-2 (]: Began compiling node model.audience_builder.cohort_evidence
+[0m05:14:57.519647 [debug] [Thread-4 (]: Began compiling node model.audience_builder.cohort_summary
+[0m05:14:57.523642 [debug] [Thread-2 (]: Writing injected SQL for node "model.audience_builder.cohort_evidence"
+[0m05:14:57.528642 [debug] [Thread-4 (]: Writing injected SQL for node "model.audience_builder.cohort_summary"
+[0m05:14:57.531645 [debug] [Thread-2 (]: Began executing node model.audience_builder.cohort_evidence
+[0m05:14:57.531645 [debug] [Thread-4 (]: Began executing node model.audience_builder.cohort_summary
+[0m05:14:57.532642 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m05:14:57.532642 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m05:14:57.533642 [debug] [Thread-2 (]: Finished running node model.audience_builder.cohort_evidence
+[0m05:14:57.534643 [debug] [Thread-4 (]: Finished running node model.audience_builder.cohort_summary
+[0m05:14:57.536645 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m05:14:57.536645 [debug] [MainThread]: Connection 'list_wncty-ptfm-data-prd-db78_development_reporting_audience_builder' was properly closed.
+[0m05:14:57.537646 [debug] [MainThread]: Connection 'model.audience_builder.cohort_features' was properly closed.
+[0m05:14:57.537646 [debug] [MainThread]: Connection 'model.audience_builder.cohort_evidence' was properly closed.
+[0m05:14:57.537646 [debug] [MainThread]: Connection 'model.audience_builder.cohort_origin_medical' was properly closed.
+[0m05:14:57.538645 [debug] [MainThread]: Connection 'model.audience_builder.cohort_summary' was properly closed.
+[0m05:14:57.539646 [debug] [MainThread]: Command end result
+[0m05:14:57.575182 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:14:57.577482 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:14:57.585494 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\run_results.json
+[0m05:14:57.586492 [debug] [MainThread]: Command `dbt compile` succeeded at 05:14:57.586492 after 7.13 seconds
+[0m05:14:57.586492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB73208DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB732B44C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB14FAC1C0>]}
+[0m05:14:57.587501 [debug] [MainThread]: Flushing usage events
+[0m05:14:57.778320 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:16:46.287485 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF2E008DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF2EFC83D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF2EFC81F0>]}
+
+
+============================== 05:16:46.290486 | 86ad714b-5491-4d07-b53f-5332638b769b ==============================
+[0m05:16:46.290486 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:16:46.292492 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs'}
+[0m05:16:47.444819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '86ad714b-5491-4d07-b53f-5332638b769b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF2E0D8C40>]}
+[0m05:16:47.501758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '86ad714b-5491-4d07-b53f-5332638b769b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF50DAC1C0>]}
+[0m05:16:47.503760 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m05:16:48.038251 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m05:16:48.209290 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m05:16:48.210290 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m05:16:48.210290 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m05:16:48.248805 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '86ad714b-5491-4d07-b53f-5332638b769b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF51970EE0>]}
+[0m05:16:48.341738 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:16:48.344739 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:16:48.355881 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '86ad714b-5491-4d07-b53f-5332638b769b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF519A4160>]}
+[0m05:16:48.356892 [info ] [MainThread]: Found 7 models, 4 sources, 667 macros
+[0m05:16:48.357875 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '86ad714b-5491-4d07-b53f-5332638b769b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF519A4190>]}
+[0m05:16:48.361009 [info ] [MainThread]: 
+[0m05:16:48.361984 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m05:16:48.362697 [info ] [MainThread]: 
+[0m05:16:48.362697 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m05:16:48.369237 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_wncty-ptfm-data-prd-db78_development_reporting_audience_builder'
+[0m05:16:48.370237 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m05:16:50.057538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '86ad714b-5491-4d07-b53f-5332638b769b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF5191D6F0>]}
+[0m05:16:50.058538 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m05:16:50.064538 [debug] [Thread-1 (]: Began running node model.audience_builder.cohort_origin_cases
+[0m05:16:50.064538 [debug] [Thread-2 (]: Began running node model.audience_builder.cohort_origin_eligibility
+[0m05:16:50.065538 [debug] [Thread-3 (]: Began running node model.audience_builder.cohort_origin_medical
+[0m05:16:50.065538 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_cases'
+[0m05:16:50.066538 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_eligibility'
+[0m05:16:50.066538 [debug] [Thread-3 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_medical'
+[0m05:16:50.067537 [debug] [Thread-1 (]: Began compiling node model.audience_builder.cohort_origin_cases
+[0m05:16:50.068544 [debug] [Thread-2 (]: Began compiling node model.audience_builder.cohort_origin_eligibility
+[0m05:16:50.068544 [debug] [Thread-3 (]: Began compiling node model.audience_builder.cohort_origin_medical
+[0m05:16:50.078669 [debug] [Thread-1 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_cases"
+[0m05:16:50.084670 [debug] [Thread-2 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_eligibility"
+[0m05:16:50.187632 [debug] [Thread-3 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_medical"
+[0m05:16:50.189630 [debug] [Thread-1 (]: Began executing node model.audience_builder.cohort_origin_cases
+[0m05:16:50.190633 [debug] [Thread-2 (]: Began executing node model.audience_builder.cohort_origin_eligibility
+[0m05:16:50.190633 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m05:16:50.190633 [debug] [Thread-3 (]: Began executing node model.audience_builder.cohort_origin_medical
+[0m05:16:50.190633 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m05:16:50.193111 [debug] [Thread-1 (]: Finished running node model.audience_builder.cohort_origin_cases
+[0m05:16:50.193111 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m05:16:50.194112 [debug] [Thread-2 (]: Finished running node model.audience_builder.cohort_origin_eligibility
+[0m05:16:50.195127 [debug] [Thread-3 (]: Finished running node model.audience_builder.cohort_origin_medical
+[0m05:16:50.197114 [debug] [Thread-4 (]: Began running node model.audience_builder.cohort_events
+[0m05:16:50.197114 [debug] [Thread-4 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_events'
+[0m05:16:50.198111 [debug] [Thread-4 (]: Began compiling node model.audience_builder.cohort_events
+[0m05:16:50.208320 [debug] [Thread-4 (]: Writing injected SQL for node "model.audience_builder.cohort_events"
+[0m05:16:50.209314 [debug] [Thread-4 (]: Began executing node model.audience_builder.cohort_events
+[0m05:16:50.210315 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m05:16:50.211316 [debug] [Thread-4 (]: Finished running node model.audience_builder.cohort_events
+[0m05:16:50.212318 [debug] [Thread-2 (]: Began running node model.audience_builder.cohort_features
+[0m05:16:50.212318 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_origin_eligibility, now model.audience_builder.cohort_features)
+[0m05:16:50.213317 [debug] [Thread-2 (]: Began compiling node model.audience_builder.cohort_features
+[0m05:16:50.229667 [debug] [Thread-2 (]: On model.audience_builder.cohort_features: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "wellnecity", "target_name": "dev", "node_id": "model.audience_builder.cohort_features"} */
+
+
+        select 
+
+    datetime_diff(
+        cast(date_trunc(current_date(), month) as datetime),
+        cast(cast('2025-01-01' as date) as datetime),
+        month
+    )
+
+  
+[0m05:16:50.230667 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m05:16:50.770525 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=wncty-ptfm-data-prd-db78&j=bq:US:cee8e12b-df1a-4c8a-b98e-ae58156ab562&page=queryresults
+[0m05:16:50.950415 [debug] [Thread-2 (]: SQL status: OK in 0.179 seconds
+[0m05:16:51.454368 [debug] [Thread-2 (]: Writing injected SQL for node "model.audience_builder.cohort_features"
+[0m05:16:51.456388 [debug] [Thread-2 (]: Began executing node model.audience_builder.cohort_features
+[0m05:16:51.458376 [debug] [Thread-2 (]: Finished running node model.audience_builder.cohort_features
+[0m05:16:51.459374 [debug] [Thread-1 (]: Began running node model.audience_builder.cohort_evidence
+[0m05:16:51.460682 [debug] [Thread-4 (]: Began running node model.audience_builder.cohort_summary
+[0m05:16:51.460682 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_origin_cases, now model.audience_builder.cohort_evidence)
+[0m05:16:51.461682 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_events, now model.audience_builder.cohort_summary)
+[0m05:16:51.461682 [debug] [Thread-1 (]: Began compiling node model.audience_builder.cohort_evidence
+[0m05:16:51.462684 [debug] [Thread-4 (]: Began compiling node model.audience_builder.cohort_summary
+[0m05:16:51.466682 [debug] [Thread-1 (]: Writing injected SQL for node "model.audience_builder.cohort_evidence"
+[0m05:16:51.472178 [debug] [Thread-4 (]: Writing injected SQL for node "model.audience_builder.cohort_summary"
+[0m05:16:51.473833 [debug] [Thread-1 (]: Began executing node model.audience_builder.cohort_evidence
+[0m05:16:51.474411 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m05:16:51.474988 [debug] [Thread-4 (]: Began executing node model.audience_builder.cohort_summary
+[0m05:16:51.476041 [debug] [Thread-1 (]: Finished running node model.audience_builder.cohort_evidence
+[0m05:16:51.476584 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m05:16:51.478249 [debug] [Thread-4 (]: Finished running node model.audience_builder.cohort_summary
+[0m05:16:51.479892 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m05:16:51.480437 [debug] [MainThread]: Connection 'list_wncty-ptfm-data-prd-db78_development_reporting_audience_builder' was properly closed.
+[0m05:16:51.480980 [debug] [MainThread]: Connection 'model.audience_builder.cohort_evidence' was properly closed.
+[0m05:16:51.481520 [debug] [MainThread]: Connection 'model.audience_builder.cohort_features' was properly closed.
+[0m05:16:51.481520 [debug] [MainThread]: Connection 'model.audience_builder.cohort_origin_medical' was properly closed.
+[0m05:16:51.482532 [debug] [MainThread]: Connection 'model.audience_builder.cohort_summary' was properly closed.
+[0m05:16:51.483532 [debug] [MainThread]: Command end result
+[0m05:16:51.527526 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:16:51.531527 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:16:51.540534 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\run_results.json
+[0m05:16:51.541535 [debug] [MainThread]: Command `dbt compile` succeeded at 05:16:51.541535 after 5.35 seconds
+[0m05:16:51.542532 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF2E008DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF50DAC1C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF5194D840>]}
+[0m05:16:51.542532 [debug] [MainThread]: Flushing usage events
+[0m05:16:51.840319 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:22:15.290191 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F180B08E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F182AC83D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F182AC81F0>]}
+
+
+============================== 05:22:15.294184 | 102f7928-2b2b-43e6-9e3e-05a1e684e7aa ==============================
+[0m05:22:15.294184 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:22:15.295186 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt compile --profiles-dir .dbt', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs'}
+[0m05:22:16.437656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '102f7928-2b2b-43e6-9e3e-05a1e684e7aa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A3B8FCD0>]}
+[0m05:22:16.493728 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '102f7928-2b2b-43e6-9e3e-05a1e684e7aa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A38AC1F0>]}
+[0m05:22:16.495217 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m05:22:17.033529 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m05:22:17.206588 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 5 files changed.
+[0m05:22:17.207591 [debug] [MainThread]: Partial parsing: updated file: audience_builder://models\04_evidence\cohort_evidence.sql
+[0m05:22:17.207591 [debug] [MainThread]: Partial parsing: updated file: audience_builder://models\01_origin\cohort_origin_cases.sql
+[0m05:22:17.208591 [debug] [MainThread]: Partial parsing: updated file: audience_builder://macros\generate_cohort_events.sql
+[0m05:22:17.208591 [debug] [MainThread]: Partial parsing: updated file: audience_builder://models\03_feature\cohort_features.sql
+[0m05:22:17.209591 [debug] [MainThread]: Partial parsing: updated file: audience_builder://models\05_summary\cohort_summary.sql
+[0m05:22:17.611401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '102f7928-2b2b-43e6-9e3e-05a1e684e7aa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A54CC610>]}
+[0m05:22:17.705190 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:22:17.708189 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:22:17.718195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '102f7928-2b2b-43e6-9e3e-05a1e684e7aa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A56F40D0>]}
+[0m05:22:17.719194 [info ] [MainThread]: Found 7 models, 4 sources, 667 macros
+[0m05:22:17.720195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '102f7928-2b2b-43e6-9e3e-05a1e684e7aa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A56F4100>]}
+[0m05:22:17.723195 [info ] [MainThread]: 
+[0m05:22:17.724196 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m05:22:17.724196 [info ] [MainThread]: 
+[0m05:22:17.726196 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m05:22:17.730713 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_wncty-ptfm-data-prd-db78_development_reporting_audience_builder'
+[0m05:22:17.730713 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m05:22:19.305945 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '102f7928-2b2b-43e6-9e3e-05a1e684e7aa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A51B1CF0>]}
+[0m05:22:19.305945 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m05:22:19.311394 [debug] [Thread-1 (]: Began running node model.audience_builder.cohort_origin_cases
+[0m05:22:19.311394 [debug] [Thread-2 (]: Began running node model.audience_builder.cohort_origin_eligibility
+[0m05:22:19.312376 [debug] [Thread-3 (]: Began running node model.audience_builder.cohort_origin_medical
+[0m05:22:19.312376 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_cases'
+[0m05:22:19.313370 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_eligibility'
+[0m05:22:19.313370 [debug] [Thread-3 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_origin_medical'
+[0m05:22:19.314371 [debug] [Thread-1 (]: Began compiling node model.audience_builder.cohort_origin_cases
+[0m05:22:19.314371 [debug] [Thread-2 (]: Began compiling node model.audience_builder.cohort_origin_eligibility
+[0m05:22:19.315371 [debug] [Thread-3 (]: Began compiling node model.audience_builder.cohort_origin_medical
+[0m05:22:19.323918 [debug] [Thread-1 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_cases"
+[0m05:22:19.330420 [debug] [Thread-2 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_eligibility"
+[0m05:22:19.334431 [debug] [Thread-3 (]: Writing injected SQL for node "model.audience_builder.cohort_origin_medical"
+[0m05:22:19.335860 [debug] [Thread-2 (]: Began executing node model.audience_builder.cohort_origin_eligibility
+[0m05:22:19.336877 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m05:22:19.336877 [debug] [Thread-1 (]: Began executing node model.audience_builder.cohort_origin_cases
+[0m05:22:19.337876 [debug] [Thread-2 (]: Finished running node model.audience_builder.cohort_origin_eligibility
+[0m05:22:19.338896 [debug] [Thread-3 (]: Began executing node model.audience_builder.cohort_origin_medical
+[0m05:22:19.338896 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m05:22:19.339895 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m05:22:19.340891 [debug] [Thread-1 (]: Finished running node model.audience_builder.cohort_origin_cases
+[0m05:22:19.341901 [debug] [Thread-3 (]: Finished running node model.audience_builder.cohort_origin_medical
+[0m05:22:19.342898 [debug] [Thread-4 (]: Began running node model.audience_builder.cohort_events
+[0m05:22:19.343896 [debug] [Thread-4 (]: Acquiring new bigquery connection 'model.audience_builder.cohort_events'
+[0m05:22:19.344899 [debug] [Thread-4 (]: Began compiling node model.audience_builder.cohort_events
+[0m05:22:19.347295 [debug] [Thread-4 (]: Writing injected SQL for node "model.audience_builder.cohort_events"
+[0m05:22:19.348296 [debug] [Thread-4 (]: Began executing node model.audience_builder.cohort_events
+[0m05:22:19.349311 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m05:22:19.350309 [debug] [Thread-4 (]: Finished running node model.audience_builder.cohort_events
+[0m05:22:19.350309 [debug] [Thread-1 (]: Began running node model.audience_builder.cohort_features
+[0m05:22:19.351308 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_origin_cases, now model.audience_builder.cohort_features)
+[0m05:22:19.351308 [debug] [Thread-1 (]: Began compiling node model.audience_builder.cohort_features
+[0m05:22:19.359485 [debug] [Thread-1 (]: On model.audience_builder.cohort_features: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "wellnecity", "target_name": "dev", "node_id": "model.audience_builder.cohort_features"} */
+
+
+        select 
+
+    datetime_diff(
+        cast(date_trunc(current_date(), month) as datetime),
+        cast(cast('2025-01-01' as date) as datetime),
+        month
+    )
+
+  
+[0m05:22:19.360485 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m05:22:20.075777 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=wncty-ptfm-data-prd-db78&j=bq:US:a63bca66-cff2-4599-a9fc-d5dcc5ed528d&page=queryresults
+[0m05:22:20.333433 [debug] [Thread-1 (]: SQL status: OK in 0.257 seconds
+[0m05:22:20.903356 [debug] [Thread-1 (]: Writing injected SQL for node "model.audience_builder.cohort_features"
+[0m05:22:20.905338 [debug] [Thread-1 (]: Began executing node model.audience_builder.cohort_features
+[0m05:22:20.907605 [debug] [Thread-1 (]: Finished running node model.audience_builder.cohort_features
+[0m05:22:20.908617 [debug] [Thread-2 (]: Began running node model.audience_builder.cohort_evidence
+[0m05:22:20.909627 [debug] [Thread-4 (]: Began running node model.audience_builder.cohort_summary
+[0m05:22:20.910620 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_origin_eligibility, now model.audience_builder.cohort_evidence)
+[0m05:22:20.910620 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.audience_builder.cohort_events, now model.audience_builder.cohort_summary)
+[0m05:22:20.911616 [debug] [Thread-2 (]: Began compiling node model.audience_builder.cohort_evidence
+[0m05:22:20.912619 [debug] [Thread-4 (]: Began compiling node model.audience_builder.cohort_summary
+[0m05:22:20.917005 [debug] [Thread-2 (]: Writing injected SQL for node "model.audience_builder.cohort_evidence"
+[0m05:22:20.922820 [debug] [Thread-4 (]: Writing injected SQL for node "model.audience_builder.cohort_summary"
+[0m05:22:20.923822 [debug] [Thread-2 (]: Began executing node model.audience_builder.cohort_evidence
+[0m05:22:20.924825 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m05:22:20.925826 [debug] [Thread-4 (]: Began executing node model.audience_builder.cohort_summary
+[0m05:22:20.926816 [debug] [Thread-2 (]: Finished running node model.audience_builder.cohort_evidence
+[0m05:22:20.927816 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m05:22:20.929101 [debug] [Thread-4 (]: Finished running node model.audience_builder.cohort_summary
+[0m05:22:20.930103 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m05:22:20.930103 [debug] [MainThread]: Connection 'list_wncty-ptfm-data-prd-db78_development_reporting_audience_builder' was properly closed.
+[0m05:22:20.931104 [debug] [MainThread]: Connection 'model.audience_builder.cohort_features' was properly closed.
+[0m05:22:20.931104 [debug] [MainThread]: Connection 'model.audience_builder.cohort_evidence' was properly closed.
+[0m05:22:20.932105 [debug] [MainThread]: Connection 'model.audience_builder.cohort_origin_medical' was properly closed.
+[0m05:22:20.932105 [debug] [MainThread]: Connection 'model.audience_builder.cohort_summary' was properly closed.
+[0m05:22:20.934104 [debug] [MainThread]: Command end result
+[0m05:22:20.976617 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:22:20.980619 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:22:20.991617 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\run_results.json
+[0m05:22:20.992868 [debug] [MainThread]: Command `dbt compile` succeeded at 05:22:20.992868 after 5.80 seconds
+[0m05:22:20.993887 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F180B08E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A3B8FCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1A38AC1F0>]}
+[0m05:22:20.995210 [debug] [MainThread]: Flushing usage events
+[0m05:22:21.292727 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:24:05.017744 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A849408DC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A84B3C4370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A84B3C4190>]}
+
+
+============================== 05:24:05.021501 | 1ddc88b6-2f1d-45d9-a13e-290d42600d31 ==============================
+[0m05:24:05.021501 [info ] [MainThread]: Running with dbt=1.11.11
+[0m05:24:05.022575 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run --empty --profiles-dir .dbt', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\John Hendricks\\Desktop\\repositories\\audience-builder\\dbt\\logs'}
+[0m05:24:06.216924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1ddc88b6-2f1d-45d9-a13e-290d42600d31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86C588910>]}
+[0m05:24:06.274960 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1ddc88b6-2f1d-45d9-a13e-290d42600d31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86C588AC0>]}
+[0m05:24:06.275960 [info ] [MainThread]: Registered adapter: bigquery=1.11.1
+[0m05:24:06.818507 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m05:24:06.995590 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m05:24:06.996590 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m05:24:06.996590 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m05:24:07.036590 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1ddc88b6-2f1d-45d9-a13e-290d42600d31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86CD70EB0>]}
+[0m05:24:07.132217 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\manifest.json
+[0m05:24:07.135206 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\John Hendricks\Desktop\repositories\audience-builder\dbt\target\semantic_manifest.json
+[0m05:24:07.147176 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1ddc88b6-2f1d-45d9-a13e-290d42600d31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86CDA5000>]}
+[0m05:24:07.148177 [info ] [MainThread]: Found 7 models, 4 sources, 667 macros
+[0m05:24:07.149178 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1ddc88b6-2f1d-45d9-a13e-290d42600d31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86CDA4430>]}
+[0m05:24:07.151178 [info ] [MainThread]: 
+[0m05:24:07.152176 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m05:24:07.153187 [info ] [MainThread]: 
+[0m05:24:07.153187 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m05:24:07.158186 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_wncty-ptfm-data-prd-db78'
+[0m05:24:07.159185 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m05:24:09.264985 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_wncty-ptfm-data-prd-db78, now create_wncty-ptfm-data-prd-db78_development_reporting_audience_builder)
+[0m05:24:09.265980 [debug] [ThreadPool]: Creating schema "database: "wncty-ptfm-data-prd-db78"
+schema: "development_reporting_audience_builder"
+"
+[0m05:24:09.275980 [debug] [ThreadPool]: On create_wncty-ptfm-data-prd-db78_development_reporting_audience_builder: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "wellnecity", "target_name": "dev", "connection_name": "create_wncty-ptfm-data-prd-db78_development_reporting_audience_builder"} */
+create schema if not exists `wncty-ptfm-data-prd-db78`.`development_reporting_audience_builder`
+  
+[0m05:24:09.275980 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m05:24:09.850285 [debug] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=wncty-ptfm-data-prd-db78&j=bq:US:1379cab2-b1bd-46bb-ab4a-4422faba7fbf&page=queryresults
+[0m05:24:09.852285 [error] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=wncty-ptfm-data-prd-db78&j=bq:US:1379cab2-b1bd-46bb-ab4a-4422faba7fbf&page=queryresults
+[0m05:24:09.853286 [debug] [ThreadPool]: BigQuery adapter: Unhandled error while running:
+macro create_schema
+[0m05:24:09.853286 [debug] [ThreadPool]: BigQuery adapter: Database Error
+  Access Denied: Project wncty-ptfm-data-prd-db78: User does not have bigquery.datasets.create permission in project wncty-ptfm-data-prd-db78.
+[0m05:24:09.856287 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m05:24:09.856287 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m05:24:09.857289 [debug] [MainThread]: Connection 'create_wncty-ptfm-data-prd-db78_development_reporting_audience_builder' was properly closed.
+[0m05:24:09.857289 [info ] [MainThread]: 
+[0m05:24:09.858294 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 2.70 seconds (2.70s).
+[0m05:24:09.858294 [error] [MainThread]: Encountered an error:
+Database Error
+  Access Denied: Project wncty-ptfm-data-prd-db78: User does not have bigquery.datasets.create permission in project wncty-ptfm-data-prd-db78.
+[0m05:24:09.859287 [debug] [MainThread]: Command `dbt run` failed at 05:24:09.859287 after 4.94 seconds
+[0m05:24:09.860285 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A849408DC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86CDE27A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A86CDE2860>]}
+[0m05:24:09.861287 [debug] [MainThread]: Flushing usage events
+[0m05:24:10.121279 [debug] [MainThread]: An error was encountered while trying to flush usage events

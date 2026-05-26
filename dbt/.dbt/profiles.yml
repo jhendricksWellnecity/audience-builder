@@ -1,0 +1,9 @@
+wellnecity:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: wncty-ptfm-data-prd-db78
+      dataset: development_reporting
+      threads: 4

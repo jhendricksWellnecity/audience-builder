@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: production_reporting
+    database: wncty-ptfm-data-prd-db78
+    schema: production_reporting
+    tables:
+      - name: mart_medical_claims
+        description: "Medical claims at claim x line grain"
+      - name: mart_pharmacy_claims
+        description: "Pharmacy claims at claim x line grain"
+      - name: stg_enrollment_eligibility
+        description: "Member enrollment and eligibility by coverage period"
+      - name: cohort_cases
+        description: "Members currently or previously enrolled in care management cases"
